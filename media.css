@@ -107,3 +107,8 @@
        flex-direction: row !important;
     }
  }
+ @media (max-width: 812px) and (orientation: landscape) {
+    .ulu {
+        flex-direction: row !important;
+    }
+}
