@@ -9,23 +9,7 @@
  }
  }
  
- @media (max-width: 992px) {
-    .umair {
-    position: relative;
-    width: 300px !important;
-    height: 300px !important;
-    border-radius: 50%;
-    overflow: hidden;
-    margin: 0 auto;
-}
 
-.umair img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 50%;
-}
- } 
 
   @media (max-width: 992px) { 
     #navbarNav .nav-link {
@@ -53,6 +37,21 @@
  .butt-contact {
     margin-left: 116px !important;
  }
+ .umair {
+    position: relative;
+    width: 300px !important;
+    height: 300px !important;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+.umair img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
 }
 
 @media (max-width: 768px) {
